@@ -16,8 +16,8 @@
 
 前端
 
-*  Vue
-*  Bootstrap
+*  [Vue](https://github.com/vuejs/vue)
+*  [Bootstrap](https://github.com/twbs/bootstrap)
 
 数据库使用MySQL
 
